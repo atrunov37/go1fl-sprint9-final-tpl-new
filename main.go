@@ -88,7 +88,7 @@ func maxChunks(data []int) (int, error) {
 
 			maxValue, err := maximum(data[startIndex:endIndex])
 
-			// Если в горутине произошла ошибка - посылаем в канал где слушаем ошибки
+			// Если в горутине произошла ошибка - посылаем в канал где слушаем ошибки.
 			if err != nil {
 				errorsList <- err
 			}
